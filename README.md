@@ -194,3 +194,4 @@ Contributions welcome! Please read the documentation first.
 
 **Built with ❤️ using Next.js 16 and React 19**
 
+# lms-subscription-nextjs-project
